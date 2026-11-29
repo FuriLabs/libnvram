@@ -1,0 +1,26 @@
+Source: libnvram
+Section: libs
+Priority: optional
+Maintainer: Bardia Moshiri <bardia@furilabs.com>
+Build-Depends: debhelper-compat (= 13),
+               gcc,
+               make,
+               pkg-config,
+               libglib2.0-dev,
+               libgbinder-dev,
+Standards-Version: 4.7.0
+
+Package: libnvram
+Architecture: any
+Depends: ${shlibs:Depends},
+         ${misc:Depends},
+Description: MediaTek NVRAM client library
+ shared library interfacing with MediaTek NVRAM via binder.
+
+Package: libnvram-dev
+Section: libdevel
+Architecture: any
+Depends: libnvram (= ${binary:Version}),
+         ${misc:Depends},
+Description: MediaTek NVRAM client library development files
+ Public header for libnvram.
