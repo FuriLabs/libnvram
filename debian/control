@@ -9,6 +9,8 @@ Build-Depends: debhelper-compat (= 13),
                libglib2.0-dev,
                libgbinder-dev,
 Standards-Version: 4.7.0
+Vcs-Browser: https://github.com/furilabs/libnvram
+Vcs-Git: https://github.com/furilabs/libnvram.git
 
 Package: libnvram
 Architecture: any
